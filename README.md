@@ -1,28 +1,80 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Anushka Saini, data and machine learning: raw data to pattern to forecast to decision">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Anushka Saini. A notebook cell runs anushka.describe(): B.Tech CSE (Data Science), 3rd year at Bennett University. Focus: forecasting, risk decisions, natural language to SQL. Open to data analytics, data science and AI internships.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://anushka-saini.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/anushka-saini-a45491358/">LinkedIn</a> ·
+  <a href="https://anushka-saini.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/anushka-saini-a45491358/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/anushkasaini15/">LeetCode</a> &nbsp;·&nbsp;
   <a href="mailto:anushkaaa2022@gmail.com">Email</a>
 </p>
 
-I'm a third-year CSE (Data Science) student at **Bennett University**, looking for **data analytics, data science and AI internships**.
+### Selected work
 
-### Questions I've worked on
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/anushka-saini/sku-demand-forecasting">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-forecast-dark.svg">
+          <img src="assets/card-forecast-light.svg" width="100%" alt="Demand Forecasting: 21 methods compared on 150 Walmart M5 items, 28 days ahead. 28% less error than repeating last week.">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/anushka-saini/Cost-Aware-Fraud-Detection-with-Delay-Aware-Decisioning">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-fraud-dark.svg">
+          <img src="assets/card-fraud-light.svg" width="100%" alt="Cost-Aware Fraud Detection: routes each payment to Allow, Review or Block with SHAP reasons. PR-AUC 0.873 on held-out days of simulated PaySim data.">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/anushka-saini/Askbase-nl2sql">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-schemasense-dark.svg">
+          <img src="assets/card-schemasense-light.svg" width="100%" alt="SchemaSense: plain English to SQL with a safety check on every query. Stopped all 18 red-team attacks.">
+        </picture>
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/anushka-saini/ghostwater-ai">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-ghostwater-dark.svg">
+          <img src="assets/card-ghostwater-light.svg" width="100%" alt="GhostWater AI, in progress: water leak detection from pressure and flow sensors on the BattLeDIM benchmark, aiming to locate the leak zone and rank alerts for inspection.">
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-| The question | What came out of it |
-|---|---|
-| **How much will a store sell in the next 28 days?**<br>[Demand Forecasting](https://github.com/anushka-saini/sku-demand-forecasting) · [demo](https://sku-demand-forecasting-6skpfqcuzaiw6jrncevnkk.streamlit.app/) · team of 3 | Compared 21 methods on Walmart M5 data. 28% less error than repeating last week. |
-| **Should this payment go through?**<br>[Fraud Detection](https://github.com/anushka-saini/Cost-Aware-Fraud-Detection-with-Delay-Aware-Decisioning) · team project | Allow, Review or Block, with reasons. On simulated held-out data, none of 822 frauds were allowed. |
-| **Can you ask a database in plain English?**<br>[SchemaSense](https://github.com/anushka-saini/Askbase-nl2sql) · [demo](https://schemasense-nl2sql-2fnmqvdehcyy9jphkq5m9t.streamlit.app/) · team of 3 | Writes the SQL and checks it before running. Stopped all 18 red-team attacks. |
-| **Where is the water leaking?**<br>[GhostWater AI](https://github.com/anushka-saini/ghostwater-ai) · *in progress* | Working towards locating leak zones from pressure and flow sensors. |
+<p align="center">
+  <sub>Live demos: <a href="https://sku-demand-forecasting-6skpfqcuzaiw6jrncevnkk.streamlit.app/">Demand Forecasting</a> &nbsp;·&nbsp; <a href="https://schemasense-nl2sql-2fnmqvdehcyy9jphkq5m9t.streamlit.app/">SchemaSense</a></sub>
+</p>
 
 ### Toolbox
-`Python` `SQL` `Java` `Pandas` `scikit-learn` `XGBoost` `LightGBM` `Power BI` `FastAPI` `Streamlit` `Git`
 
-**Now learning:** DSA in Java, time series forecasting, MLOps
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <img src="assets/toolbox-light.svg" width="100%" alt="Toolbox. Analyse: Python, SQL, Pandas, NumPy, Excel, Power BI. Model: scikit-learn, XGBoost, LightGBM, SHAP. Ship: FastAPI, Streamlit, Git, Java. Learning: DSA in Java, time series, MLOps. 200+ LeetCode problems solved.">
+</picture>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <img src="assets/footer-light.svg" width="100%" alt="Open to internships, let's talk.">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="mailto:anushkaaa2022@gmail.com">anushkaaa2022@gmail.com</a> &nbsp;·&nbsp;
+  <a href="https://anushka-saini.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/anushka-saini-a45491358/">LinkedIn</a>
+</p>
